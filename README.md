@@ -8,7 +8,7 @@
 
 ![Model](https://img.shields.io/badge/Kling-4.5%20Preview-111111)
 ![Styles](https://img.shields.io/badge/Styles-19%20(%2B3%20%E5%A4%96%E6%8C%82%E4%BB%8B%E8%B4%A8)-2ea44f)
-![Cases](https://img.shields.io/badge/Full%20Cases-27-f59e0b)
+![Cases](https://img.shields.io/badge/Full%20Cases-28-f59e0b)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
 ---
@@ -154,6 +154,22 @@ anime-action-sakuga/          ← 复制到 .workbuddy/skills/ 下即可
 
 完整提示词见 [`examples/10-wong-fei-hung-casino-45s-exaggerated.md`](examples/10-wong-fei-hung-casino-45s-exaggerated.md)。
 
+### 案例 28 首帧（真人实拍）
+
+案例 28「黄飞鸿 · 雨夜宝芝林 · 45s 真人一镜到底」的首帧（三十出头英俊武生版，定稿），2688×1536，35mm 胶片抓拍写实提示词直出，未做后期：
+
+![案例 28 首帧](docs/keyframes/k04-baozhilin-younger.png)
+
+备选版（四十五岁老成版，同场景同光同构图，只换人物外观）：
+
+![案例 28 首帧 · 老成版](docs/keyframes/k03-baozhilin.png)
+
+- 换脸不换景：只改外貌段（四十五岁、细纹胡茬、旧疤、洗旧棉麻长衫），其余段落逐字不动——**同一场景能稳定出双版本，靠的是把「外貌段」写成独立可替换的一块**。
+
+- 一帧锁全组人：黄师傅（45 岁、细纹胡茬、耳侧垂辫、洗旧黑棉麻长衫、白袖里、褪色红腰带、右手收拢的黑油纸伞）＋ 门口教头（白衬衫背带、白手套、双手铜头短棍、冷硬表情）＋ 身后四名戴竹斗笠的灰蓝短打打手；琥珀纸灯笼 + 冷青绿雨夜天光，粗颗粒、暗角、光晕溢出，画面无任何文字。
+- **真人感靠什么**：写旧的布料（肩线塌、领口磨亮、腰带毛边、布鞋泥点）＋ 皮肤微瑕（毛孔、油光、胡茬、细纹、旧疤）＋ 胶片瑕疵（粗颗粒、暗角、划痕、高光溢出、曝光不足半档）＋ 手持抓拍（轻微对焦误差、动作模糊）＋ 一句 `不要海报构图、不要对称摆拍、不要磨皮、不要 CG 感`。
+- 可直接作首帧 / 参考图喂给 Kling 4.5，接 [`examples/28`](examples/28-wong-fei-hung-baozhilin-rain-onecut-45s.md) 的 45 秒提示词跑 480p 样片；`严格从提供的参考图开始` 一句由此才成立。
+
 ---
 
 ## 它是怎么工作的（五步）
@@ -254,6 +270,7 @@ anime-action-sakuga/
 │   ├── 25-telekinesis-street-zero-vfx-15s.md           # 15s 念力掀街 · 零魔法光效
 │   ├── 26-rain-bridge-harpoon-3d-2d-impact-45s.md      # 45s 风格化 3D + 2D 冲击帧雨夜飙车
 │   ├── 27-tokyo-rooftop-parkour-30s.md                 # 30s 写实 3D 跑酷 12 镜 11 硬切
+│   ├── 28-wong-fei-hung-baozhilin-rain-onecut-45s.md  # 45s 真人实拍一镜到底 黄飞鸿雨夜宝芝林（自制案例）
 └── docs/
     └── keyframes/                                       # 案例 10 关键帧（README 展示用）
 ```

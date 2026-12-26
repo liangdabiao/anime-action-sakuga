@@ -49,7 +49,8 @@ description: 动作片（Action Sakuga / anime-action-sakuga）——可灵 Klin
   `examples/24-gods-of-the-arena-45s.md`（45s · 真人+CG 神话神战 · 9 块秒表）·
   `examples/25-telekinesis-street-zero-vfx-15s.md`（15s · 念力掀街 · 零魔法光效）·
   `examples/26-rain-bridge-harpoon-3d-2d-impact-45s.md`（45s · 风格化 3D + 2D 冲击帧 · 雨夜飙车）·
-  `examples/27-tokyo-rooftop-parkour-30s.md`（30s · 写实 3D 跑酷 · 12 镜 11 硬切）
+  `examples/27-tokyo-rooftop-parkour-30s.md`（30s · 写实 3D 跑酷 · 12 镜 11 硬切）·
+  `examples/28-wong-fei-hung-baozhilin-rain-onecut-45s.md`（45s · 真人实拍一镜到底 · 黄飞鸿雨夜药铺 · 末 6 秒揭示）
 
 ---
 
@@ -192,7 +193,7 @@ description: 动作片（Action Sakuga / anime-action-sakuga）——可灵 Klin
 ```
 **管死**：流派笔触、角色性格、色彩、禁止项、升级节点、开场 2 镜；**放手**：具体招式、衔接、转场花招。半管半放最差（masterclass §5）。
 
-**G. 秒表长脚本｜真人实拍 / 3D CG（案例 21–27 / `references/live-action-and-cg.md` §6）**
+**G. 秒表长脚本｜真人实拍 / 3D CG（案例 21–28 / `references/live-action-and-cg.md` §6）**
 ```text
 【总述】电影级生存动作大片，45 秒连续一镜到底，照片级写实，粗粝质感。
 【参考图绑定】严格从提供的参考图开始，全片保持其五官、发型、服饰与身形比例完全一致。
@@ -293,7 +294,7 @@ description: 动作片（Action Sakuga / anime-action-sakuga）——可灵 Klin
 每镜严格保持同一五官、发型、服装与配色；无多余角色；全程无音乐、无对白；无文字、无字幕、无水印、无 3D 或写实渲染。
 ```
 **3D 片改用六字段段块**（段/运镜/动作秒表/特效碰撞/音效光影/环境反馈/转场），格式与三级碰撞配方见 `references/3d-action-and-director-system.md` §三；3D 写实片尾缀把「无 3D」改成「无 2D 卡通化、无塑料感」，冲击只写主题色过曝。
-**真人实拍 / 3D CG 片改用 G 型秒表脚本**（总述 → 参考图绑定 → 人物/场景/规格 → 秒表块 → 摄影与音效总则 → 严格约束），范例 `examples/21`–`27`；尾缀把「无 3D」改成「无对白、无旁白、无字幕、无文字 Logo、无角色分身、无换装、无血腥、无卡通感与游戏感」。
+**真人实拍 / 3D CG 片改用 G 型秒表脚本**（总述 → 参考图绑定 → 人物/场景/规格 → 秒表块 → 摄影与音效总则 → 严格约束），范例 `examples/21`–`28`；尾缀把「无 3D」改成「无对白、无旁白、无字幕、无文字 Logo、无角色分身、无换装、无血腥、无卡通感与游戏感」。
 
 ---
 
